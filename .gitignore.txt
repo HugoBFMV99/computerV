@@ -1,0 +1,33 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Fotografías y datos biométricos
+dataset/
+*.pkl
+*.pickle
+
+# Bases de datos
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Reportes y capturas
+reportes/
+capturas/
+
+# Configuración local
+.env

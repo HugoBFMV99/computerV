@@ -1,0 +1,1 @@
+La base de datos asistencia.db se genera al ejecutar el notebook.

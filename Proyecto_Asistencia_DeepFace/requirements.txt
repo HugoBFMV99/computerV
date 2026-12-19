@@ -1,0 +1,9 @@
+deepface
+opencv-python
+pandas
+numpy
+matplotlib
+ipywidgets
+openpyxl
+tf-keras
+jupyter
